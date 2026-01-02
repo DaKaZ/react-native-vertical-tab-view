@@ -1,6 +1,6 @@
 {
-  "name": "react-native-vertical-tab-view",
-  "version": "0.1.3",
+  "name": "react-native-vertical-tab-view-fork",
+  "version": "1.0.1",
   "description": "Vertical & Horizontal Tab view component for React Native",
   "main": "src/index.js",
   "files": [
@@ -25,17 +25,14 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/DaKaZ/react-native-vertical-tab-view.git"
+    "url": "git+https://github.com/PhirunAIML/react-native-vertical-tab-view.git"
   },
-  "author": "Michael S. Kazmier <dakazmier@gmail.com> (https://github.com/DaKaZ/)",
+  "author": "Michael S. Kazmier <dakazmier@gmail.com> (https://github.com/PhirunAIML/)",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/DaKaZ/react-native-vertical-tab-view/issues"
+    "url": "https://github.com/PhirunAIML/react-native-vertical-tab-view/issues"
   },
-  "homepage": "https://github.com/DaKaZ/react-native-vertical-tab-view.git#readme",
-  "dependencies": {
-    "react-native-tab-view": "^1.0.2"
-  },
+  "homepage": "https://github.com/PhirunAIML/react-native-vertical-tab-view.git#readme",
   "devDependencies": {
     "@expo/vector-icons": "^6.3.1",
     "babel-jest": "^22.4.4",
@@ -53,11 +50,13 @@
     "react": "16.3.1",
     "react-dom": "16.3.1",
     "react-native": "~0.55.4",
-    "react-test-renderer": "16.3.1"
+    "react-test-renderer": "16.3.1",
+    "stream-browserify": "^3.0.0"
   },
   "peerDependencies": {
     "react": "*",
-    "react-native": "*"
+    "react-native": "*",
+    "react-native-pager-view": ">=5.0.0"
   },
   "jest": {
     "preset": "react-native",
@@ -70,5 +69,8 @@
     "snapshotSerializers": [
       "enzyme-to-json/serializer"
     ]
+  },
+  "dependencies": {
+    "react-native-tab-view": "1.0.2"
   }
 }
